@@ -26,4 +26,57 @@ This project allows users to browse products, view and submit reviews, and see r
 ---
 
 ## 🏗️ Architecture Overview
+React Frontend
+|
+| HTTPS
+v
+CloudFront (CDN)
+|
+v
+S3 (Static Website Hosting)
+|
+v
+API Gateway (REST API)
+|
+v
+AWS Lambda
+|
+v
+DynamoDB
 
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React (Vite)
+- JavaScript
+- Custom CSS (Dark UI)
+- React Router
+
+### Backend & Cloud
+- AWS Lambda
+- AWS API Gateway
+- Amazon DynamoDB
+- AWS S3
+- AWS CloudFront
+- AWS SDK v3
+
+---
+
+## 📁 Project Structure
+
+
+src/
+├─ components/
+│ ├─ ProductCard.jsx
+│ ├─ StarRating.jsx
+├─ pages/
+│ ├─ Home.jsx
+│ ├─ ProductDetails.jsx
+├─ services/
+│ └─ reviewService.js
+├─ App.jsx
+├─ main.jsx
+└─ index.css
